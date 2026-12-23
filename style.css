@@ -1,0 +1,58 @@
+#taskList li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #f4f6f9;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+#taskList li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.complete-btn {
+    background: #16a34a;
+    padding: 8px 12px;
+}
+
+.complete-btn:hover {
+    background: #15803d;
+}
+
+.delete-btn {
+    background: #dc2626;
+    padding: 8px 12px;
+}
+
+.delete-btn:hover {
+    background: #b91c1c;
+}
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.filter-btn {
+    background: #e5e7eb;
+    color: #333;
+    padding: 8px 12px;
+}
+
+.filter-btn:hover {
+    background: #cbd5e1;
+}
+
+.filter-btn.active {
+    background: #2563eb;
+    color: white;
+}
